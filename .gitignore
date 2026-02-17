@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.js
+!src/index.js
+.DS_Store
+.vscode/
+*.log
+npm-debug.log*

@@ -1,0 +1,17 @@
+{
+  "name": "alab-317-1-1",
+  "version": "1.0.0",
+  "description": "ALAB 317.1.1: Working with TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "tsc && node dist/index.js"
+  },
+  "keywords": ["typescript", "class", "generics"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
